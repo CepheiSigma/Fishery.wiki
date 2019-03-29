@@ -1,4 +1,4 @@
-## 🐟 Fishery
+## 🐟 [Fishery](https://github.com/CepheiSigma/Fishery/wiki)
 
 ### ⚗️ 使用
 
